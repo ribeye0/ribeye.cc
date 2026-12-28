@@ -139,6 +139,7 @@ h1 span {width:9%;aspect-ratio:3.3;background:#008ecb;margin-bottom:3.9%}
 .github {filter:brightness(0) invert(1)}
 .arrow {display:inline-block;position:relative;width:.72em;height:.72em;border:solid currentColor;border-width:2px 2px 0 0;flex-shrink:0}
 .arrow::before {position:absolute;content:"";width:145%;height:2px;right:-1px;top:-1px;background:currentColor;transform-origin:right center;transform:rotate(-45deg)}
+.audio-projects .arrow {transform:rotate(135deg)}
 .phones {position:relative;width:18px;height:17px;border:2px solid;border-bottom:none;border-radius:10px 10px 3px 3px}
 .phones::before,.phones::after {position:absolute;content:"";bottom:-1px;left:-2px;width:5px;height:9px;border-radius:2px;background:currentColor}
 .phones::after {left:auto;right:-2px}
@@ -173,8 +174,7 @@ article p {color:#3d4c68;line-height:1.8;font-size:1rem;flex:1;text-wrap:pretty}
 .meta span:first-child {gap:6px}
 .meta span:first-child::before {content:"";border-radius:50%;height:9px;width:9px;background:var(--dot)}
 .meta span+span {border-left:1px solid #c7d1df;padding-left:10px;font-family:Arial,sans-serif;letter-spacing:0}
-.meta a {
-  z-index:2;
+.meta .repo {
   display:inline-flex;
   align-items:center;
   justify-content:center;
@@ -186,12 +186,12 @@ article p {color:#3d4c68;line-height:1.8;font-size:1rem;flex:1;text-wrap:pretty}
   color:var(--ink);
   border-radius:6px;
 }
-.meta a:hover,.meta a:focus-visible {background:#e4edfc;text-decoration:underline;text-underline-offset:3px}
-.meta a img {width:17px;height:17px}
+article:has(h3 a:is(:hover,:focus-visible)) .repo {background:#e4edfc;text-decoration:underline;text-underline-offset:3px}
+.repo img {width:17px;height:17px}
 @container (max-width: 280px) {
   .meta {grid-template-columns:1fr auto;row-gap:3px}
   .meta span+span {grid-row:2;border:0;padding-left:15px}
-  .meta a {grid-column:2;grid-row:1/3;margin-block:0}
+  .meta .repo {grid-column:2;grid-row:1/3;margin-block:0}
 }
 .about {border-top:2px dashed #bdcde6;padding:44px 0 60px}
 .about h2 {margin-bottom:18px}
