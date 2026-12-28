@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8faff">
+  <meta name="description" content="ribeye0 的開源專案，從日語音聲轉錄、翻譯和播放，到動畫畫質修復與遊戲工具。">
+  <title>ribeye0 — 開源專案與個人網站</title>
+  <link rel="canonical" href="https://ribeye.cc/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ribeye.cc/">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:title" content="ribeye0 — 開源專案與個人網站">
+  <meta property="og:description" content="喜歡聽音聲、看動畫，也喜歡寫程式。這裡收錄了我寫給自己用的開源工具。">
+  <meta property="og:image" content="https://ribeye.cc/assets/share.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ribeye0 的像素字標與頭像 CD 封面">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://ribeye.cc/assets/share.png">
+  <meta name="twitter:image:alt" content="ribeye0 的像素字標與頭像 CD 封面">
+  <link rel="icon" href="assets/profile.jpg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="main.js"></script>
+</head>
+<body id="home">
+  <a href="#projects" class="skip" data-en="Skip to projects">跳到專案</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#home"><img src="assets/profile.jpg" alt="" width="40" height="40">ribeye0</a>
+      <nav aria-label="導覽" data-label-en="Navigation">
+        <a href="#home" aria-current="location" data-en="Home">首頁</a>
+        <a href="#projects" data-en="Projects">專案</a>
+        <a href="#about" data-en="About">關於我</a>
+      </nav>
+      <button class="language" aria-label="Switch to English" hidden>
+        <i class="globe" aria-hidden="true"></i><span>EN</span>
+      </button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-label="個人簡介" data-label-en="Introduction">
+      <div class="wrap">
+        <div class="hero-copy">
+          <h1><img src="assets/wordmark.png" width="70" height="16" alt="ribeye0"><span aria-hidden="true"></span></h1>
+          <p><span data-en="I like audio dramas, anime, and coding.">喜歡聽音聲、看動畫，也喜歡寫程式。</span><br><span data-en="I share the tools I build for myself.">這裡收錄了我寫給自己用的開源工具。</span></p>
+          <div class="actions">
+            <a class="key dark" href="https://github.com/ribeye0"><img class="github" src="assets/github-mark.svg" width="20" height="20" alt="">GitHub<i class="arrow" aria-hidden="true"></i></a>
+            <a class="key" href="https://onsei.cc/"><i class="phones" aria-hidden="true"></i><span data-en="Audio tools">音聲工具集</span><i class="arrow" aria-hidden="true"></i></a>
+          </div>
+        </div>
+        <div class="album" aria-hidden="true">
+          <div class="disc"></div>
+          <div class="case"><img src="assets/profile.jpg" alt="" width="1254" height="1254" fetchpriority="high"></div>
+          <i class="spark spark-a"></i><i class="spark spark-b"></i><i class="spark spark-c"></i>
+        </div>
+      </div>
+    </section>
+    <section class="wrap projects" id="projects">
+      <div class="section-head">
+        <h2><img class="pixel" src="assets/folder.png" width="32" height="24" alt=""><span data-en="Open-source projects">開源專案</span></h2>
+        <div class="filters" role="group" aria-label="依專案類型篩選" data-label-en="Filter projects" hidden>
+          <button data-type="all" aria-pressed="true" data-en="All">全部</button>
+          <button data-type="audio" aria-pressed="false" data-en="Audio">音聲</button>
+          <button data-type="video" aria-pressed="false" data-en="Video">影像</button>
+          <button data-type="game" aria-pressed="false" data-en="Games">遊戲</button>
+        </div>
+      </div>
+      <div class="grid">
+        <article data-category="audio">
+          <h3><img src="assets/player.png" alt=""><a href="https://onsei.cc/#yogurt">Yogurt Player<i class="arrow" aria-hidden="true"></i></a></h3>
+          <p data-en="Play Japanese audio dramas and ASMR on Android with DLsite Play, offline subtitles, and tap-to-replay.">Android 音聲播放器，支援 DLsite Play、離線產生字幕和逐句重播。</p>
+          <div class="meta"><span style="--dot:#ba69d2">Kotlin</span><span>Android</span><a href="https://github.com/ribeye0/yogurt-player" aria-label="Yogurt Player GitHub"><img src="assets/github-mark.svg" width="17" height="17" alt="">GitHub</a></div>
+        </article>
+        <article data-category="audio">
+          <h3><img src="assets/headphones.png" alt=""><a href="https://onsei.cc/#ownsei">Ownsei<i class="arrow" aria-hidden="true"></i></a></h3>
+          <p data-en="Make bilingual subtitles from Japanese audio on your computer. Replay each line as you edit, then export to SRT or VTT.">在本機把日語音聲轉成雙語字幕。校對時可逐句回聽，完成後匯出 SRT 或 VTT。</p>
+          <div class="meta"><span style="--dot:#4987c4">Python</span><span>Windows / Linux</span><a href="https://github.com/ribeye0/ownsei" aria-label="Ownsei GitHub"><img src="assets/github-mark.svg" width="17" height="17" alt="">GitHub</a></div>
+        </article>
+        <article data-category="video">
+          <h3><img src="assets/tv.png" alt=""><a href="https://ribeye0.github.io/AniMender/">AniMender<i class="arrow" aria-hidden="true"></i></a></h3>
+          <p data-en="A set of mpv shaders that repair broken lines in anime and upscale 1080p video to 4K during playback.">為 mpv 寫的著色器。播放動畫時能即時修補斷裂的線條，並將 1080p 放大到 4K。</p>
+          <div class="meta"><span style="--dot:#7b65c7">GLSL</span><span>mpv</span><a href="https://github.com/ribeye0/AniMender" aria-label="AniMender GitHub"><img src="assets/github-mark.svg" width="17" height="17" alt="">GitHub</a></div>
+        </article>
+        <article data-category="audio">
+          <h3><img src="assets/folder.png" alt=""><a href="https://onsei.cc/#dldr">DLDR<i class="arrow" aria-hidden="true"></i></a></h3>
+          <p data-en="Download DLsite purchases in batches, organize your library, and listen to playlists with synced subtitles.">批次下載 DLsite 已購作品、分類收藏、建立播放清單，播放時同步顯示字幕。</p>
+          <div class="meta"><span style="--dot:#c0784a">Rust</span><span>Desktop / CLI</span><a href="https://github.com/ribeye0/dldr" aria-label="DLDR GitHub"><img src="assets/github-mark.svg" width="17" height="17" alt="">GitHub</a></div>
+        </article>
+        <article data-category="audio">
+          <h3><img src="assets/chick.png" alt=""><a href="https://onsei.cc/#poachicken">Poachicken<i class="arrow" aria-hidden="true"></i></a></h3>
+          <p data-en="Batch transcribe Japanese audio and video or make Chinese subtitles offline with Vulkan acceleration.">用 Vulkan 加速，在本機批次轉錄日語影音，或直接翻成中文字幕。</p>
+          <div class="meta"><span style="--dot:#dd6582">C++</span><span>Windows / Linux</span><a href="https://github.com/ribeye0/poachicken" aria-label="Poachicken GitHub"><img src="assets/github-mark.svg" width="17" height="17" alt="">GitHub</a></div>
+        </article>
+        <article data-category="game">
+          <h3><img src="assets/terminal.png" alt=""><a href="https://github.com/ribeye0/eggroll-endfield/blob/main/README.md" data-href-en="https://github.com/ribeye0/eggroll-endfield/blob/main/README.en.md">EggRoll<i class="arrow" aria-hidden="true"></i></a></h3>
+          <p data-en="A text-based pull tracker for Arknights: Endfield. Keep your history locally and view stats by banner.">《明日方舟：終末地》的本機抽卡分析工具。用純文字介面查看各卡池的統計。</p>
+          <div class="meta"><span style="--dot:#4389be">TypeScript</span><span>Windows / Linux</span><a href="https://github.com/ribeye0/eggroll-endfield" aria-label="EggRoll GitHub"><img src="assets/github-mark.svg" width="17" height="17" alt="">GitHub</a></div>
+        </article>
+      </div>
+      <span class="sr" role="status"></span>
+    </section>
+    <section class="wrap about" id="about">
+      <h2>
+        <img class="avatar" src="assets/profile.jpg" alt="" width="60" height="60">
+        <span data-en="About me">關於我</span>
+      </h2>
+      <p data-en="I’m ribeye0. I like writing code to solve small, everyday problems.">我是 ribeye0。我喜歡寫程式解決日常的小麻煩。</p>
+      <p data-en="I like software that runs locally. If you find a bug or have an idea, open an issue on the project’s GitHub repository.">我偏好能在本機執行的軟體。如果你發現問題或有新點子，歡迎到各專案的 GitHub 開個 Issue。</p>
+    </section>
+  </main>
+  <footer><div class="wrap"><span>© ribeye0</span><a href="#home"><span data-en="Back to top">回到頂端</span> ↑</a></div></footer>
+</body>
+</html>
